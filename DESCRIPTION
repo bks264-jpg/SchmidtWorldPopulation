@@ -1,0 +1,23 @@
+Package: SchmidtWorldPopulation
+Type: Package
+Title: World Cup and UN World Population Data and Visualization
+Version: 0.1.0
+Author: Brooke Schmidt
+Maintainer: Brooke Schmidt <your.email@nau.edu>
+Description: Contains cleaned UN World Population estimates (1950-2020),
+    FIFA World Cup tournament attendance statistics, and a graphing function
+    to plot historical population trends by country.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+    dplyr,
+    ggplot2,
+    magrittr,
+    rlang
+Depends: 
+    R (>= 3.5)
+Config/roxygen2/version: 8.1.1
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
